@@ -1,0 +1,120 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        /* Navbar - Mobile First */
+        nav {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            padding: 10px;
+            color: white;
+            background-color: #333;
+            margin: 5px 0;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            nav {
+                flex-direction: row;
+                gap: 20px;
+            }
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        img {
+            width: 50vw;
+            height: auto;
+
+            /* Use one based on roll number */
+            border-radius: 50px; /* Even Roll Number */
+            /* border-radius: 20px;  Odd Roll Number */
+
+            margin-bottom: 20px;
+        }
+
+        /* Video and Button Styling */
+        video,
+        button {
+            background-color: blue; /* Change according to roll number */
+            /*
+            Green -> background-color: green;
+            Purple -> background-color: purple;
+            */
+
+        }
+
+        video {
+           width: 500px;   /* Half of device width */
+           padding: 10px;
+
+        }
+
+        button {
+             border: none;
+             padding: 12px 24px;
+             color: white;
+             margin: 20px 0;
+             cursor: pointer;
+        }
+
+        button:hover {
+            background-color: aqua;
+            
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #ddd;
+        }
+
+        /* Grid - Desktop First */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .grid-item {
+            background-color: lightgray;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Mobile Layout */
+        @media (max-width: 767px) {
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        video,
+button {
+    background-color: blue;
+}
